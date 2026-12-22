@@ -4,7 +4,7 @@ class Camusdb < Formula
   desc "Distributed SQL database"
   homepage "https://github.com/camusdb/camusdb"
   # Explicit, because Homebrew can read the "64" in "...-osx-arm64.tar.gz" as the version.
-  version "0.19.1"
+  version "0.20.5"
   license "MIT"
 
   livecheck do
@@ -14,23 +14,23 @@ class Camusdb < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/camusdb/camusdb/releases/download/v0.19.1/camusdb-0.19.1-osx-arm64.tar.gz"
-      sha256 "a795e76847b8f4af08be4b2e07fffb83dbe5c601f330f147cd2f41d571618035"
+      url "https://github.com/camusdb/camusdb/releases/download/v0.20.5/camusdb-0.20.5-osx-arm64.tar.gz"
+      sha256 "febc041c4d897b3eea18f5deccbf4a87450e7b0f3d3299dbdbe849efdb944bae"
     end
     on_intel do
-      url "https://github.com/camusdb/camusdb/releases/download/v0.19.1/camusdb-0.19.1-osx-x64.tar.gz"
-      sha256 "d30148343bd18fa8103c9ffc8f210bad454d86c7bbe257d539ba9e6a9266698d"
+      url "https://github.com/camusdb/camusdb/releases/download/v0.20.5/camusdb-0.20.5-osx-x64.tar.gz"
+      sha256 "d8f45f3c75e453a63765cab2fd72b1cc0bbeb59fe31e6f8b8afee575db807e40"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/camusdb/camusdb/releases/download/v0.19.1/camusdb-0.19.1-linux-arm64.tar.gz"
-      sha256 "7511c0feb014372a1e8be1806a49f5239743767f478ff5e979311ba47930f6d1"
+      url "https://github.com/camusdb/camusdb/releases/download/v0.20.5/camusdb-0.20.5-linux-arm64.tar.gz"
+      sha256 "32244bf56e64aa13e457500f74a79743fd3fd2133c76a666c96b4b48adef81cf"
     end
     on_intel do
-      url "https://github.com/camusdb/camusdb/releases/download/v0.19.1/camusdb-0.19.1-linux-x64.tar.gz"
-      sha256 "9ca19d9b7377a5c9bec114341cfcf305eea169a61595534ef92df0cdce0d30da"
+      url "https://github.com/camusdb/camusdb/releases/download/v0.20.5/camusdb-0.20.5-linux-x64.tar.gz"
+      sha256 "45b62f77cce52164081ce7c5e98b837afcba7b5757952b32d30287872c59a03d"
     end
   end
 
